@@ -30,6 +30,11 @@ open `http://127.0.0.1:8000/`
 # PyPI
 Setup described at https://packaging.python.org/tutorials/packaging-projects/
 
-- Generate distribution packages for the package with `python setup.py sdist bdist_wheel`
+- Generate distribution packages for the package from the same directory where setup.py is located with:
+
+```
+python setup.py sdist bdist_wheel
+```
+
 - Login to `https://pypi.org`
 - Use `twine upload dist/*` to upload your package and enter your credentials for the account you registered on the real PyPI
