@@ -20,7 +20,7 @@ pip3 install caption.tar.gz
 
 ## Check:
 ```
-pip3 list -v | grep -E "caption|yagf"
+pip3 list -v | grep -E "caption|yafg"
 ```
 
 ## Test it:
