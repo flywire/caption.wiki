@@ -14,8 +14,7 @@ pip3 install git+https://github.com/flywire/caption
 
 ## **or** install from local source:
 ```
-tar -czvf caption.tar.gz caption
-pip3 install caption.tar.gz
+pip3 install -e E:\source\repos\caption
 ```
 
 ## Check:
