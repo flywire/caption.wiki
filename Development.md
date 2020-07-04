@@ -1,4 +1,12 @@
+## Resources
 
+Markdown:
+- https://www.markdownguide.org/cheat-sheet
+- https://commonmark.org/help/
+- Main reference: https://daringfireball.net/projects/markdown/
+
+Extensions:
+- https://python-markdown.github.io/extensions/api/
 
 ## Get ready to install:
 ```
