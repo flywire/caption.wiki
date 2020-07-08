@@ -35,6 +35,12 @@ pip3 list -v | grep -E "caption|yafg"
 Run `mkdocs serve`
 open `http://127.0.0.1:8000/`
 
+**or test from code folder:**
+
+```
+>python -m markdown -x caption ..\MkDocsTest\docs\index.md >index.html
+```
+
 # PyPI
 Setup described at https://packaging.python.org/tutorials/packaging-projects/
 
