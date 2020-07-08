@@ -7,6 +7,7 @@ Markdown:
 
 Extensions:
 - https://python-markdown.github.io/extensions/api/
+- https://python-markdown.github.io/cli/
 
 ## Get ready to install:
 ```
