@@ -63,7 +63,7 @@ Once you have the css files a quick and dirty reference can be generated in Wind
 - `echo ^<link rel="stylesheet" href="docs/css/styles.css"^> > css.html & echo ^<link rel="stylesheet" href="docs/css/extra.css"^> >> css.html`
 
 Use like:
-- `copy css.html index.* & python -m markdown -x caption -x extra -x codehilite index.md >index.html`
+- `(>nul copy /y css.html index.*) & python -m markdown -x caption -x extra -x codehilite index.md >index.html`
 
 # PyPI
 Setup described at https://packaging.python.org/tutorials/packaging-projects/
