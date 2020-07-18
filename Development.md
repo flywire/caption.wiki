@@ -42,6 +42,8 @@ D:\source\repos\caption\docs\css\styles.css
 D:\source\repos\caption\docs\images\gplv3.png
 ```
 
+The images path seems to conflict between mkdocs and running the extension from python. Either change the path or execute mkdocs from the code folder and python from the docs folder under it.
+
 Run `mkdocs serve` from code folder and open `http://127.0.0.1:8000/` in browser
 
 * mkdocs gives nice output and generates `index.html` in a folder under your environment %TEMP% path
@@ -56,6 +58,12 @@ D:\source\repos\caption>python -m markdown -x caption -x extra -x codehilite .\d
 * view index.html in text editor or browser as required
 * for coloured code: https://python-markdown.github.io/extensions/code_hilite/#step-2-add-css-classes
 * Note css style sheet references added to the top of `Index.html` in https://github.com/flywire/caption/issues/3#issuecomment-660130402
+
+Once you have the css files a quick and dirty reference can be generated in Windows like:
+- `echo ^<link rel="stylesheet" href="docs/css/styles.css"^> > css.html & echo ^<link rel="stylesheet" href="docs/css/extra.css"^> >> css.html`
+
+Use like:
+- `copy css.html index.* & python -m markdown -x caption -x extra -x codehilite index.md >index.html`
 
 # PyPI
 Setup described at https://packaging.python.org/tutorials/packaging-projects/
