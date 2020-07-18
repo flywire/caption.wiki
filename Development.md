@@ -55,7 +55,7 @@ Run `mkdocs serve` from code folder and open `http://127.0.0.1:8000/` in browser
 * Note css style sheet example in https://github.com/flywire/caption/issues/3#issuecomment-660130402
 
 Once you have the css files a reference can be generated in Windows like:
-- `echo ^<link rel="stylesheet" href="docs/css/styles.css"^> > css.html & echo ^<link rel="stylesheet" href="docs/css/extra.css"^> >> css.html`
+- `echo ^<link rel="stylesheet" href="css/styles.css"^> > css.html & echo ^<link rel="stylesheet" href="css/extra.css"^> >> css.html`
 
 And a quick and dirty prepend like:
 - `(>nul copy /y css.html index.*) & python -m markdown -x caption -x extra -x codehilite index.md >> index.html`
