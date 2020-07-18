@@ -42,17 +42,17 @@ D:\source\repos\caption\docs\css\styles.css
 D:\source\repos\caption\docs\images\gplv3.png
 ```
 
-The images path seems to conflict between mkdocs and running the extension from python. Either change the path or execute mkdocs from the code folder and python from the docs folder under it.
+The images path seems to conflict between mkdocs and running the extension from python. Run mkdocs from the code folder and python from the docs folder under it or change the image path as needed.
 
 Run `mkdocs serve` from code folder and open `http://127.0.0.1:8000/` in browser
 
-* mkdocs gives nice output and generates `index.html` in a folder under your environment %TEMP% path
+* mkdocs gives nice output and generates `index.html` in a folder under your environment `%TEMP%` path
 * it still requires extra css for the content types added
 
-**or test from code folder:**
+**or test from code\docs folder:**
 
 ```
-D:\source\repos\caption>python -m markdown -x caption -x extra -x codehilite .\docs\index.md >index.html
+D:\source\repos\caption\docs>python -m markdown -x caption -x extra -x codehilite index.md >index.html
 ```
 
 * view index.html in text editor or browser as required
