@@ -32,14 +32,30 @@ pip3 list -v | grep -E "caption|yafg"
 ```
 
 ## Test it:
-Run `mkdocs serve`
-open `http://127.0.0.1:8000/`
+
+Put these files together:
+```
+D:\source\repos\caption\mkdocs.yml
+D:\source\repos\caption\docs\index.md
+D:\source\repos\caption\docs\css\extra.css
+D:\source\repos\caption\docs\css\styles.css
+D:\source\repos\caption\docs\images\gplv3.png
+```
+
+Run `mkdocs serve` from code folder and open `http://127.0.0.1:8000/` in browser
+
+* mkdocs gives nice output and generates `index.html` in a folder under your environment %TEMP% path
+* it still requires extra css for the content types added
 
 **or test from code folder:**
 
 ```
->python -m markdown -x caption ..\MkDocsTest\docs\index.md >index.html
+D:\source\repos\caption>python -m markdown -x caption -x extra -x codehilite .\docs\index.md >index.html
 ```
+
+* view index.html in text editor or browser as required
+* for coloured code: https://python-markdown.github.io/extensions/code_hilite/#step-2-add-css-classes
+* Note css style sheet references added to the top of `Index.html` in https://github.com/flywire/caption/issues/3#issuecomment-660130402
 
 # PyPI
 Setup described at https://packaging.python.org/tutorials/packaging-projects/
