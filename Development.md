@@ -67,6 +67,7 @@ The test folder has unittest program(s) to test functionality. These tests are p
 ```
 python -m unittest -v test_caption.captionTestCase
 ```
+Reference: https://docs.python.org/3/library/unittest.html
 
 # PyPI
 Setup described at https://packaging.python.org/tutorials/packaging-projects/
