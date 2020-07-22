@@ -60,6 +60,14 @@ Once you have the css files a reference can be generated in Windows like:
 And a quick and dirty prepend like:
 - `(>nul copy /y css.html index.*) & python -m markdown -x caption -x extra -x codehilite index.md >> index.html`
 
+# unittest
+
+The test folder has unittest program(s) to test functionality. These tests are part of a CI system but can be run locally from the test folder:
+
+```
+python -m unittest -v test_caption.captionTestCase
+```
+
 # PyPI
 Setup described at https://packaging.python.org/tutorials/packaging-projects/
 
