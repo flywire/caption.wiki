@@ -14,8 +14,9 @@ Follow https://www.mkdocs.org/getting-started/ to install and test MkDocs
 
 **Note:** Load caption module
 
-The Caption repository now containd a Docs folder and a `mkdocs.yml` file with the configuration.
+The Caption repository now contains a Docs folder and a `mkdocs.yml` file with the configuration. Install the local project in _editable_ mode and update the files:
 
+1. (.venv) E:\caption>`py -m pip install -e .` # project in current directory
 1. Replace the following files for the example then serve the documents again and open the site:
 
 **docs\index.md** - See [#3#issuecomment-660130402
