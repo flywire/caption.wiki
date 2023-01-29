@@ -50,3 +50,7 @@ Save the following image as **docs\images\gplv3.png**
 
 ![gplv3](https://user-images.githubusercontent.com/11288701/215239449-c9fbd91b-a4a9-4f6a-9bb4-e16df8cf3057.png)
 
+Sample **docs\css** files:
+
+* [extra.css](https://github.com/flywire/caption/files/10528753/extra.css.txt)
+* [styles.css](https://github.com/flywire/caption/files/10528754/styles.css.txt)
