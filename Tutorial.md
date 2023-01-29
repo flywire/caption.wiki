@@ -42,4 +42,6 @@ html = markdown.markdown(input, extensions=[ImageExtension()])
 print(html)
 ```
 
-Run with `python test.py > test.html` and open html file in browser or text editor
+Run with `python test.py > test.html`
+
+Open html file in browser and text editor. The browser will use an image placeholder and display the alt text. Hover the mouse over the image to display the title or copy the image address.
