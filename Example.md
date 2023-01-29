@@ -9,6 +9,7 @@ This is a short example to demonstrate caption features using [MkDocs](https://w
 
 Follow https://www.mkdocs.org/getting-started/ to install and test MkDocs
 1. (.venv) E:\caption>`pip install mkdocs`
+1. (.venv) E:\caption>`py -m pip install -e .`
 1. (.venv) E:\caption>`mkdocs serve`
 1. Open http://127.0.0.1:8000/ in your browser, and you'll see the default home page being displayed
 
