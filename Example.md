@@ -13,7 +13,7 @@ This is a short example to demonstrate caption features using [MkDocs](https://w
 
     ```
     pip install mkdocs
-    py -m pip install -e .
+    mkdocs new .
     mkdocs serve
     ```
    Open http://127.0.0.1:8000/ in your browser, and you'll see the default home page being displayed.
